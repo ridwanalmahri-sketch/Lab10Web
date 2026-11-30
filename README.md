@@ -54,27 +54,27 @@ lab10_php_oop/
 6. Tambah artikel dengan semua field (judul, kategori, status, tag, isi). Kosongkan judul lalu kirim: pesan kesalahan muncul dan data lain tidak hilang.
 7. Uji kategori: tambah, ubah, dan coba nama kategori yang sama (harus ditolak).
 
-```http://localhost/lab10_php_oop/produk.php```
+***1*** ```http://localhost/lab10_php_oop/produk.php```
 <img width="1919" height="597" alt="image" src="https://github.com/user-attachments/assets/17ea6418-0fe4-4e38-9e13-c91f663814b3" />
 
-```http://localhost/lab10_php_oop/artikel/index```
+***3***```http://localhost/lab10_php_oop/artikel/index```
 <img width="1919" height="896" alt="image" src="https://github.com/user-attachments/assets/05925247-7aa6-4fb8-b48a-8aa16d631448" />
 
-```http://localhost/lab10_php_oop/artikel/tambah```
+***4***```http://localhost/lab10_php_oop/artikel/tambah```
 <img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/96faba86-9d06-41e6-96af-50209caf8ac9" />
 
-```http://localhost/lab10_php_oop/artikel/ubah?id=1```
+***5***```http://localhost/lab10_php_oop/artikel/ubah?id=1```
 <img width="1919" height="891" alt="image" src="https://github.com/user-attachments/assets/e1c31a5b-a0ae-493f-b925-c8c07434e96a" />
 
-```http://localhost/lab10_php_oop/kategori/index```
+***6***```http://localhost/lab10_php_oop/kategori/index```
 <img width="1918" height="890" alt="image" src="https://github.com/user-attachments/assets/b94566e5-8bc8-47b0-a600-cc5cf56ba7a2" />
 
-```http://localhost/lab10_php_oop/kategori/tambah```
+***7***```http://localhost/lab10_php_oop/kategori/tambah```
 <img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/522a7d71-ef24-4ddb-afdb-718e77e3fc27" />
 
-```http://localhost/lab10_php_oop/kategori/ubah?id=1```
+***8***```http://localhost/lab10_php_oop/kategori/ubah?id=1```
 <img width="1913" height="891" alt="image" src="https://github.com/user-attachments/assets/897aeb0f-3f31-4a51-86e5-5062b4d574cf" />
 
-```http://localhost/lab10_php_oop/admin/rahasia```
+***9***```http://localhost/lab10_php_oop/admin/rahasia```
 <img width="1906" height="891" alt="image" src="https://github.com/user-attachments/assets/bc93f3e8-d97f-4747-a2b4-859219e5ef87" />
 
