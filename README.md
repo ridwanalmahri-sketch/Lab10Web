@@ -53,8 +53,4 @@ lab10_php_oop/
 5. Buka /lab10_php_oop/produk.php (class Produk).
 6. Tambah artikel dengan semua field (judul, kategori, status, tag, isi). Kosongkan judul lalu kirim: pesan kesalahan muncul dan data lain tidak hilang.
 7. Uji kategori: tambah, ubah, dan coba nama kategori yang sama (harus ditolak).
-<<<<<<< HEAD
 
-
-=======
->>>>>>> 45062b3 (Update project)
