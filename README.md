@@ -51,7 +51,7 @@ $config = [
 
 ## Struktur Folder
 
-=======
+
 # Lab10Web - PHP OOP dan Framework Modular
 
 ## Deskripsi
@@ -71,7 +71,8 @@ dan URL rewrite `.htaccess`. Contoh CRUD: modul **artikel**.
 5. Buka `http://localhost/lab10_php_oop/artikel/index`.
 
 ## Struktur Folder
->>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
+<img width="998" height="892" alt="image" src="https://github.com/user-attachments/assets/d2e85c9f-3413-4ed5-9df3-b16c56f3417f" />
+
 ```
 lab10_php_oop/
 ├── .htaccess
