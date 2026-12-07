@@ -15,9 +15,13 @@ try {
 <?php if ($pesanFlash !== ""): ?>
     <div class="pesan"><?= htmlspecialchars($pesanFlash, ENT_QUOTES, "UTF-8") ?></div>
 <?php endif; ?>
+<<<<<<< HEAD
 <?php if (Auth::check()): ?>
 <a href="/lab10_php_oop/artikel/tambah">Tambah Artikel</a>
 <?php endif; ?>
+=======
+<a href="/lab10_php_oop/artikel/tambah">Tambah Artikel</a>
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
 <br><br>
 <table class="data">
     <tr><th>No</th><th>Judul</th><th>Kategori</th><th>Status</th><th>Tag</th><th>Isi</th><th>Dibuat</th><th>Aksi</th></tr>
@@ -34,14 +38,20 @@ try {
         <td><?= htmlspecialchars(mb_strimwidth($row["isi"], 0, 60, "..."), ENT_QUOTES, "UTF-8") ?></td>
         <td><?= htmlspecialchars($row["created_at"], ENT_QUOTES, "UTF-8") ?></td>
         <td>
+<<<<<<< HEAD
             <?php if (Auth::check()): ?>
+=======
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
             <a href="/lab10_php_oop/artikel/ubah?id=<?= (int)$row["id"] ?>">Ubah</a>
             <form action="/lab10_php_oop/artikel/hapus" method="POST" style="display:inline"
                   onsubmit="return confirm('Hapus artikel ini?')">
                 <input type="hidden" name="id" value="<?= (int)$row["id"] ?>">
                 <button type="submit">Hapus</button>
             </form>
+<<<<<<< HEAD
             <?php else: ?>-<?php endif; ?>
+=======
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
         </td>
     </tr>
     <?php endforeach; ?>

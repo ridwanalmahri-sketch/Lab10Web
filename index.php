@@ -1,15 +1,22 @@
 <?php
+<<<<<<< HEAD
 session_start();
 ob_start(); // menampung output agar header() redirect tetap bisa dipakai di dalam module
 
 require_once __DIR__ . "/class/Database.php";
 require_once __DIR__ . "/class/Form.php";
 require_once __DIR__ . "/class/Auth.php";
+=======
+require_once __DIR__ . "/class/Database.php";
+require_once __DIR__ . "/class/Form.php";
+session_start();
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
 
 $path = $_SERVER["PATH_INFO"] ?? "/artikel/index";
 $segments = array_values(array_filter(explode("/", trim($path, "/"))));
 $module = $segments[0] ?? "artikel";
 $page   = $segments[1] ?? "index";
+<<<<<<< HEAD
 $routeKey = $module . "/" . $page;
 
 // Whitelist route
@@ -54,6 +61,23 @@ if (in_array($routeKey, $adminRoutes, true)) {
 
 // Route yang hanya memproses lalu redirect (tanpa layout)
 if ($routeKey === "artikel/hapus" || $routeKey === "auth/logout") {
+=======
+
+// Whitelist route
+$routes = [
+    "artikel/index"  => __DIR__ . "/module/artikel/index.php",
+    "artikel/tambah" => __DIR__ . "/module/artikel/tambah.php",
+    "artikel/ubah"   => __DIR__ . "/module/artikel/ubah.php",
+    "artikel/hapus"  => __DIR__ . "/module/artikel/hapus.php",
+    "kategori/index"  => __DIR__ . "/module/kategori/index.php",
+    "kategori/tambah" => __DIR__ . "/module/kategori/tambah.php",
+    "kategori/ubah"   => __DIR__ . "/module/kategori/ubah.php"
+];
+$routeKey = $module . "/" . $page;
+
+// Route hapus hanya memproses lalu redirect, jadi dijalankan sebelum output HTML
+if ($routeKey === "artikel/hapus") {
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
     require $routes[$routeKey];
     exit;
 }

@@ -26,7 +26,11 @@ class Database
     /* ---------- USERS ---------- */
     public function getAllUsers()
     {
+<<<<<<< HEAD
         $result = $this->conn->query("SELECT id, nama, email, role FROM users ORDER BY id");
+=======
+        $result = $this->conn->query("SELECT id, nama, email FROM users");
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
         return $result->fetch_all(MYSQLI_ASSOC);
     }
 
@@ -122,6 +126,7 @@ class Database
         return $stmt->execute();
     }
 
+<<<<<<< HEAD
     /* ---------- AUTENTIKASI (Praktikum 11) ---------- */
     public function findUserByEmail($email)
     {
@@ -146,6 +151,8 @@ class Database
         return $stmt->execute();
     }
 
+=======
+>>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
     public function close()
     {
         $this->conn->close();
