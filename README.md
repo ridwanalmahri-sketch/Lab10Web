@@ -71,7 +71,6 @@ dan URL rewrite `.htaccess`. Contoh CRUD: modul **artikel**.
 5. Buka `http://localhost/lab10_php_oop/artikel/index`.
 
 ## Struktur Folder
-<img width="998" height="892" alt="image" src="https://github.com/user-attachments/assets/d2e85c9f-3413-4ed5-9df3-b16c56f3417f" />
 
 ```
 lab10_php_oop/
@@ -174,103 +173,87 @@ Response HTML ke Browser
 
 **Class Mobil** - `http://localhost/lab10_php_oop/mobil.php`
 
-![Class Mobil](screenshots/01-class-mobil.png)
+<img width="1919" height="431" alt="image" src="https://github.com/user-attachments/assets/02499676-93a2-4a60-afa8-0c7c822dbbb6" />
 
 **Latihan 1: class Mahasiswa** - `http://localhost/lab10_php_oop/latihan1_mahasiswa.php`
 
 Tiga object dibuat dengan data berbeda. Setelah program studi Andi diubah, Budi dan Citra tidak berubah, membuktikan object bersifat independen.
 
-![Class Mahasiswa](screenshots/02-latihan1-mahasiswa.png)
+<img width="1912" height="617" alt="image" src="https://github.com/user-attachments/assets/e10bfebf-64ab-4fc8-b557-be53d2ef25b8" />
 
 ### 2. Class Form
 
 **Kode class Form** - `class/Form.php`
 
-![Kode class Form](screenshots/03-class-form-kode.png)
+<img width="1919" height="426" alt="image" src="https://github.com/user-attachments/assets/50c62238-4952-47f3-bc45-c0bde180e814" />
 
 **Penggunaan Form** - `http://localhost/lab10_php_oop/form_input.php`
 
 Semua tipe input tampil: text, password, date, radio, select, checkbox, dan textarea.
 
-![Penggunaan Form](screenshots/04-penggunaan-form.png)
+<img width="1919" height="422" alt="image" src="https://github.com/user-attachments/assets/2291b477-852c-4405-bf5f-490191cdd232" />
 
 **Hasil pengiriman data (checkbox lebih dari satu nilai)**
 
-![Hasil POST Form](screenshots/05-form-hasil-post.png)
+<img width="1919" height="219" alt="image" src="https://github.com/user-attachments/assets/efd801fe-ef60-4432-80a2-9320d586df32" />
 
 ### 3. Class Database
 
 **Koneksi Database** - `http://localhost/lab10_php_oop/test_koneksi.php`
 
-![Koneksi database berhasil](screenshots/06-koneksi-database.png)
+<img width="1919" height="139" alt="image" src="https://github.com/user-attachments/assets/04d012fe-764f-49fb-b1b3-759f664ec3a6" />
 
 **Insert user dengan prepared statement** - `http://localhost/lab10_php_oop/form_user.php`
 
-![Form user dan pesan berhasil](screenshots/07-form-user.png)
-
-**Data tersimpan di tabel users (phpMyAdmin)**
-
-![Tabel users](screenshots/08-tabel-users.png)
+<img width="1919" height="304" alt="image" src="https://github.com/user-attachments/assets/b9e5ff21-3293-4977-8c46-be1e1d1d625e" />
 
 ### 4. Struktur Direktori, Template, dan Routing
 
 **Struktur direktori project di VS Code**
 
-![Struktur direktori](screenshots/09-struktur-direktori.png)
+<img width="998" height="892" alt="image" src="https://github.com/user-attachments/assets/d2e85c9f-3413-4ed5-9df3-b16c56f3417f" />
 
 **Template (header, sidebar, footer)**
 
-![Template](screenshots/10-template.png)
+<img width="1919" height="102" alt="image" src="https://github.com/user-attachments/assets/8f902747-c2b6-4419-8713-1054705720a4" />
 
 **Routing** - `index.php` dengan whitelist route
 
-![Kode router](screenshots/11-routing-kode.png)
+<img width="1662" height="328" alt="image" src="https://github.com/user-attachments/assets/40e7ee7a-ab42-4cb9-b725-059555815ac5" />
 
 **URL rewrite** - `http://localhost/lab10_php_oop/artikel/index` terbuka tanpa `index.php`
 
-![URL rewrite](screenshots/12-url-rewrite.png)
+<img width="1918" height="885" alt="image" src="https://github.com/user-attachments/assets/635e591d-365f-4ef6-a97d-9d694a003f25" />
 
 ### 5. Hasil Pengujian CRUD Artikel
 
 **Daftar artikel (Read)**
 
-![Daftar artikel](screenshots/13-artikel-index.png)
+<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/63781944-a53e-4551-a535-b815f7694ee8" />
 
 **Tambah artikel (Create)**
 
-![Tambah artikel](screenshots/14-artikel-tambah.png)
+<img width="1918" height="878" alt="image" src="https://github.com/user-attachments/assets/c8104355-83ed-45ed-b674-2505abdd8380" />
 
 **Validasi server-side: pesan kesalahan tampil dan data input tidak hilang**
 
-![Validasi artikel](screenshots/15-artikel-validasi.png)
+<img width="1918" height="880" alt="image" src="https://github.com/user-attachments/assets/9278a28f-1999-47b4-9a25-879a555a1d74" />
 
 **Ubah artikel (Update)**
 
-![Ubah artikel](screenshots/16-artikel-ubah.png)
+<img width="1919" height="880" alt="image" src="https://github.com/user-attachments/assets/f96a05d9-961a-4f98-b838-414df08b5c11" />
 
 **Hapus artikel (Delete)**
 
-![Hapus artikel](screenshots/17-artikel-hapus.png)
+<img width="1919" height="879" alt="image" src="https://github.com/user-attachments/assets/25899343-0e42-42c6-8571-b5e487156b29" />
 
-**Uji tanda kutip dan karakter khusus (prepared statement)**
-
-![Karakter khusus](screenshots/18-artikel-karakter-khusus.png)
 
 ### 6. Latihan Pengayaan
 
 **A. Class Produk** - `http://localhost/lab10_php_oop/produk.php`
 
-![Class Produk](screenshots/19-class-produk.png)
+<img width="1918" height="539" alt="image" src="https://github.com/user-attachments/assets/3b6040a2-9574-45ee-b5f7-9dca3b84b127" />
 
-**D. Modul kategori** - daftar, tambah, dan ubah
-
-![Daftar kategori](screenshots/20-kategori-index.png)
-
-![Tambah dan ubah kategori](screenshots/21-kategori-tambah-ubah.png)
-
-**Menu kategori pada sidebar**
-
-![Sidebar kategori](screenshots/22-sidebar-kategori.png)
 
 ### 7. Praktikum 11: Autentikasi
 
@@ -280,53 +263,38 @@ Semua tipe input tampil: text, password, date, radio, select, checkbox, dan text
 
 **Registrasi** - `http://localhost/lab10_php_oop/auth/register`
 
-![Form registrasi](screenshots/25-registrasi.png)
+<img width="1919" height="884" alt="image" src="https://github.com/user-attachments/assets/8e22f779-62a4-44bc-9d44-641a33b28106" />
 
 **Validasi registrasi (password kurang dari 8 karakter, email sudah terdaftar)**
 
-![Validasi registrasi](screenshots/26-registrasi-validasi.png)
+<img width="1918" height="887" alt="image" src="https://github.com/user-attachments/assets/6a6fc32a-f80f-41f7-9799-1a8e0fdc9ad5" />
 
 **Password tersimpan sebagai hash di tabel users (phpMyAdmin)**
 
-![Hash password](screenshots/27-hash-password.png)
+<img width="1345" height="130" alt="image" src="https://github.com/user-attachments/assets/08fc7633-f21f-42ca-872f-c08157159342" />
 
 **Login gagal (pesan umum)**
 
-![Login gagal](screenshots/28-login-gagal.png)
+<img width="1919" height="878" alt="image" src="https://github.com/user-attachments/assets/058c4dc3-34f4-4f4f-9a28-e2cea433f037" />
 
 **Login berhasil dan dashboard**
 
-![Dashboard](screenshots/29-dashboard.png)
-
-**Sidebar setelah login**
-
-![Sidebar login](screenshots/30-sidebar-login.png)
+<img width="1919" height="882" alt="image" src="https://github.com/user-attachments/assets/3f996fa0-aa93-448a-bccc-b5832083bf6e" />
 
 **Halaman profil**
 
-![Profil](screenshots/31-profil.png)
+<img width="1919" height="880" alt="image" src="https://github.com/user-attachments/assets/904c0128-46a7-461e-a674-62b72192ecdf" />
 
-**Logout**
-
-![Logout](screenshots/32-logout.png)
-
-**Akses dashboard tanpa login (dialihkan ke halaman login)**
-
-![Akses tanpa login](screenshots/33-akses-tanpa-login.png)
-
-**Pengujian role: admin membuka kelola pengguna**
-
-![Admin kelola](screenshots/34-admin-kelola.png)
 
 **Pengujian role: user biasa ditolak (403)**
 
-![Role 403](screenshots/35-role-403.png)
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/84acbf17-b3c0-4bed-9483-3fa711df4727" />
 
 ### 8. Halaman 404
 
 Route yang tidak terdaftar, contoh `http://localhost/lab10_php_oop/admin/rahasia`, menampilkan 404 dengan template tetap tampil.
 
-![Halaman 404](screenshots/23-halaman-404.png)
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/b6521c14-00ce-4aa2-ab90-3c19784d557c" />
 
 ## Kendala dan Solusi
 
@@ -337,5 +305,3 @@ Route yang tidak terdaftar, contoh `http://localhost/lab10_php_oop/admin/rahasia
 | (tulis kendala lain yang Anda alami) | (tulis solusi yang Anda lakukan) |
 
 <img width="1906" height="891" alt="image" src="https://github.com/user-attachments/assets/bc93f3e8-d97f-4747-a2b4-859219e5ef87" />
-
->>>>>>> 5f0bdaa823cc7b22c3929a3dda0733a85b41c71d
