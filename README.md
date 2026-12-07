@@ -1,11 +1,10 @@
-<<<<<<< HEAD
 # Lab10Web - PHP OOP, Framework Modular, dan Autentikasi
 
 Praktikum 10 dan 11 Pemrograman Web: PHP OOP, class library (Form dan Database), struktur aplikasi modular, front controller, routing whitelist, URL rewrite `.htaccess`, serta autentikasi (registrasi, login, logout, session, dan hak akses role).
 
-- **Nama:** M.Ridwan Al Mahri
-- **NIM:** 312510157
-- **Kelas:** I251B
+- **Nama: M.Ridwan Al Mahri**
+- **NIM: 312510157**
+- **Kelas: I251B**
 
 ## Deskripsi Project
 
@@ -337,8 +336,6 @@ Route yang tidak terdaftar, contoh `http://localhost/lab10_php_oop/admin/rahasia
 | (tulis kendala lain yang Anda alami) | (tulis solusi yang Anda lakukan) |
 
 ## Jawaban Pertanyaan Pemahaman
-
-Jawaban pertanyaan pemahaman Praktikum 10 ada di [JAWABAN_PERTANYAAN.md](JAWABAN_PERTANYAAN.md) dan Praktikum 11 di [JAWABAN_PRAKTIKUM_11.md](JAWABAN_PRAKTIKUM_11.md). Urutan pengerjaan lengkap ada di [LANGKAH_PENGERJAAN.md](LANGKAH_PENGERJAAN.md).
 =======
 ├── index.php
 ├── database.sql
